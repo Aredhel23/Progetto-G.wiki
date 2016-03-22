@@ -1,6 +1,6 @@
 
 
-#**Prenotare un'aula**
+#Prenotare un'aula
 
 * PORTATA: applicazione per prenotare un'aula
 * OBIETTIVO UTENTE: prenotare un'aula
