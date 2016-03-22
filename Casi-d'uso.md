@@ -11,17 +11,17 @@ supervisor: vuole assicurasi che tutto funzioni correttamente
 * PRECONDIZIONE: il teacher è identificato e autenticato
 * POSTCONDIZIONE: l'aula è prenotata  
 * SCENARIO DI SUCCESSO
--il teacher inserisce i requisiti dell'aula che vuole prenotare  
--il sistema verifica la presenza di un'aula con i requisiti specificati  
--il sistema trova l'aula  
--il sistema chiede conferma al teacher per assegnare l'aula  
+-il teacher inserisce i requisiti dell'aula che vuole prenotare
+-il sistema verifica la presenza di un'aula con i requisiti specificati
+-il sistema trova l'aula
+-il sistema chiede conferma al teacher per assegnare l'aula
 -il teacher conferma la prenotazione  
 -il sistema assegna l'aula al teacher  
 * SCENARI ALTERNATIVI  
 A-AULA NON DISPONIBILE  
--il teacher inserisce i requisiti dell'aula che vuole prenotare
--il sistema verifica la presenza di un'aula con i requisiti specificati
--il sistema non trova l'aula
+-il teacher inserisce i requisiti dell'aula che vuole prenotare  
+-il sistema verifica la presenza di un'aula con i requisiti specificati  
+-il sistema non trova l'aula  
 -il sistema suggerisce un'aula che abbia requisiti simili a quelli specificati
 -il teacher conferma la prenotazione
 -il sistema assegna l'aula al teacher  
