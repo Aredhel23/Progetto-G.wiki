@@ -87,47 +87,47 @@ B-CRASH DEL SISTEMA
 * PRECONDIZIONE: alcune aule già prenotate, il supervisor è identificato
 * POSTCONDIZIONE: la modifica della prenotazione ha avuto successo e le parti interessate sono avvisate
 * SCENARIO DI SUCCESSO: 
--il supervisor ha bisogno di modificare una prenotazione
--il supervisor richiede la cancellazione di una prenotazione pre-esistente
--il sistema chiede di spostare la prenotazione preesistente in un'altra aula
--il supervisor accetta la richiesta del sistema
--il sistema cancella la prima prenotazione e assegna l'altra aula
--il sistema avvisa il teacher della modifica
--il supervisor prenota la prima aula
--il sistema aggiorna il calendario delle prenotazioni
+-il supervisor ha bisogno di modificare una prenotazione  
+-il supervisor richiede la cancellazione di una prenotazione pre-esistente  
+-il sistema chiede di spostare la prenotazione preesistente in un'altra aula  
+-il supervisor accetta la richiesta del sistema  
+-il sistema cancella la prima prenotazione e assegna l'altra aula  
+-il sistema avvisa il teacher della modifica  
+-il supervisor prenota la prima aula  
+-il sistema aggiorna il calendario delle prenotazioni  
 * SCENARI ALTERNATIVI:
 * A
--il supervisor ha bisogno di modificare una prenotazione
--il supervisor richiede la cancellazione di una prenotazione pre-esistente
--il sistema chiede di spostare la prenotazione preesistente in un'altra aula
--il supervisor non accetta la richiesta del sistema
--il sistema cancella la prima prenotazione
--il sistema avvisa il teacher della cancellazione
--il supervisor prenota l'aula
--il sistema aggiorna il calendario delle prenotazioni
+-il supervisor ha bisogno di modificare una prenotazione  
+-il supervisor richiede la cancellazione di una prenotazione pre-esistente  
+-il sistema chiede di spostare la prenotazione preesistente in un'altra aula  
+-il supervisor non accetta la richiesta del sistema  
+-il sistema cancella la prima prenotazione  
+-il sistema avvisa il teacher della cancellazione  
+-il supervisor prenota l'aula  
+-il sistema aggiorna il calendario delle prenotazioni  
 * B
--il supervisor ha bisogno di cancellare una prenotazione
--il supervisor richiede la cancellazione di una prenotazione pre-esistente
--il sistema chiede conferma della cancellazione
--il supervisor accetta la richiesta del sistema
--il sistema cancella la prima prenotazione
--il sistema avvisa il teacher della cancellazione
--il sistema aggiorna il calendario delle prenotazioni
+-il supervisor ha bisogno di cancellare una prenotazione  
+-il supervisor richiede la cancellazione di una prenotazione pre-esistente  
+-il sistema chiede conferma della cancellazione  
+-il supervisor accetta la richiesta del sistema  
+-il sistema cancella la prima prenotazione  
+-il sistema avvisa il teacher della cancellazione  
+-il sistema aggiorna il calendario delle prenotazioni  
 * C
--il supervisor ha bisogno di creare una prenotazione
--il sistema chiede i dettagli della prenotazione 
--il sistema dà opzioni per la prenotazione
--il supervisor sceglie un opzione
--il sistema chiede conferma della scelta
--il supervisor conferma la scelta
--il sistema avvisa gli interessati della modifica
--il sistema aggiorna il calendario delle prenotazioni
-* D CRASH DEL SISTEMA
-in qualunque momento il sistema può andare in crash
--il sistema va in crash
--il sistema mostra un messaggio d'errore e invita a riprovare più tardi
-*FREQUENZA DI OCCORRENZA:
-può essere continua.
+-il supervisor ha bisogno di creare una prenotazione  
+-il sistema chiede i dettagli della prenotazione   
+-il sistema dà opzioni per la prenotazione  
+-il supervisor sceglie un opzione  
+-il sistema chiede conferma della scelta  
+-il supervisor conferma la scelta  
+-il sistema avvisa gli interessati della modifica  
+-il sistema aggiorna il calendario delle prenotazioni  
+* D CRASH DEL SISTEMA  
+in qualunque momento il sistema può andare in crash  
+-il sistema va in crash   
+-il sistema mostra un messaggio d'errore e invita a riprovare più tardi  
+*FREQUENZA DI OCCORRENZA:  
+può essere continua.  
 
 
 
