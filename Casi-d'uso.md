@@ -1,5 +1,3 @@
-#Casi d'uso
-elenco dei casi d'utilizzo del software per la prenotazione delle aule  
  
 ##Prenotare un'aula
 
