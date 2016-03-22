@@ -73,7 +73,7 @@ A-AULA NON DISPONIBILE
 -il sistema suggerisce un'aula che abbia requisiti simili a quelli specificati  
 -il supervisor conferma la prenotazione  
 -il sistema assegna l'aula al teacher  
-B-CRASH DEL SISTEMA
+B-CRASH DEL SISTEMA   
 -il sistema suggerisce al teacher di ripetere l'operazione  
 * FREQUENZA OCCORRENZA: può essere continua 
 
@@ -145,11 +145,10 @@ può essere continua.
 -il sistema dà un messaggio di conferma di avvenuta registrazione  
 -il sistema manda una conferma di avvenuta registrazione al teacher  
 * SCENARI ALTERNATIVI:
-A
+A  
 -in qualunque momento il sistema può andare in crash  
 -il sistema va in crash  
 -il sistema mostra un messaggio d'errore e invita a riprovare più tardi  
-
 * FREQUENZA DI OCCORRENZA: può essere continua  
 
 
