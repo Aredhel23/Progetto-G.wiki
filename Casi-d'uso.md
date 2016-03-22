@@ -1,6 +1,7 @@
-
-
-#Prenotare un'aula
+#Casi d'uso
+elenco dei casi d'utilizzo del software per la prenotazione delle aule  
+ 
+##Prenotare un'aula
 
 * PORTATA: applicazione per prenotare un'aula
 * OBIETTIVO UTENTE: prenotare un'aula
@@ -30,7 +31,7 @@ B-CRASH DEL SISTEMA
 -il sistema suggerisce al teacher di ripetere l'operazione
 * FREQUENZA OCCORRENZA: può essere continua
 
-#Ossevare lo stato delle prenotazioni
+##Ossevare lo stato delle prenotazioni
 
 * PORTATA: applicazione per osservare le aule prenotate
 * OBIETTIVO UTENTE: osservare quali aule sono state prenotate
@@ -48,7 +49,7 @@ A-CRASH DEL SISTEMA
 -il sistema suggerisce all'osservatore di ripetere l'operazione  
 * FREQUENZA OCCORRENZA: può essere continua
 
-#Impostare una prenotazione semestrale
+##Impostare una prenotazione semestrale
 
 * PORTATA: applicazione per impostare una prenotazione semestrale
 * OBIETTIVO UTENTE: impostare una prenotazione semestrale di un'aula
@@ -79,7 +80,7 @@ B-CRASH DEL SISTEMA
 * FREQUENZA OCCORRENZA: può essere continua 
 
 
-#Gestire Prenotazioni Straordinarie
+##Gestire Prenotazioni Straordinarie
 
 * PORTATA: applicazione per la gestione straordinaria delle aule
 * OBIETTIVO UTENTE: modificare le prenotazioni già esistenti
@@ -130,7 +131,7 @@ in qualunque momento il sistema può andare in crash
 *FREQUENZA DI OCCORRENZA:  
 può essere continua.  
 
-#Creare account teacher
+##Creare account teacher
 
 * PORTATA: applicazione per creare account ai teacher
 * OBIETTIVO UTENTE: creare account ai teacher
