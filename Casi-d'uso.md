@@ -47,7 +47,7 @@ A-CRASH DEL SISTEMA
 -il sistema suggerisce al teacher di ripetere l'operazione  
 * FREQUENZA OCCORRENZA: può essere continua
 
-#impostare una prenotazione semestrale
+#Impostare una prenotazione semestrale
 
 * PORTATA: applicazione per impostare una prenotazione semestrale
 * OBIETTIVO UTENTE: impostare una prenotazione semestrale di un'aula
