@@ -8,9 +8,9 @@
 teacher: vuole prenotare un'aula  
 osservatore: vuole verificare la prenotazione dell'aula   
 supervisor: vuole assicurasi che tutto funzioni correttamente
-* PRECONDIZIONE: il teacher e identificato e autenticato
-* POSTCONDIZIONE: l'aula è prenotatata  
-SCENARIO DI SUCCESSO
+* PRECONDIZIONE: il teacher è identificato e autenticato
+* POSTCONDIZIONE: l'aula è prenotata  
+* SCENARIO DI SUCCESSO
 -il teacher inserisce i requisiti dell'aula che vuole prenotare  
 -il sistema verifica la presenza di un'aula con i requisiti specificati  
 -il sistema trova l'aula  
@@ -44,7 +44,7 @@ SCENARIO DI SUCCESSO
 -l'osservatore osserva lo stato prenotazioni sul calendario presente sulla pagina web  
 * SCENARI ALTERNATIVI  
 A-CRASH DEL SISTEMA  
--il sistema suggerisce al teacher di ripetere l'operazione  
+-il sistema suggerisce all'osservatore di ripetere l'operazione  
 * FREQUENZA OCCORRENZA: può essere continua
 
 #Impostare una prenotazione semestrale
@@ -54,7 +54,7 @@ A-CRASH DEL SISTEMA
 * ATTORE PRIMARIO: supervisor
 * PARTI INTERESSATE:  
 supervisor: vuole prenotare un'aula per un intero semestre  
-teacher:vuole che gli sia assegnata un'aula per l'intero semestre  
+teacher: vuole che gli sia assegnata un'aula per l'intero semestre  
 osservatore: vuole verificare la prenotazione delle aule   
 * PRECONDIZIONE: il supervisor si è identificato e autenticato
 * POSTCONDIZIONE: l'aula è prenotata per un intero semestre
@@ -89,7 +89,7 @@ B-CRASH DEL SISTEMA
 * SCENARIO DI SUCCESSO: 
 -il supervisor ha bisogno di modificare una prenotazione  
 -il supervisor richiede la cancellazione di una prenotazione pre-esistente  
--il sistema chiede di spostare la prenotazione preesistente in un'altra aula  
+-il sistema chiede di spostare la prenotazione pre-esistente in un'altra aula  
 -il supervisor accetta la richiesta del sistema  
 -il sistema cancella la prima prenotazione e assegna l'altra aula  
 -il sistema avvisa il teacher della modifica  
@@ -99,7 +99,7 @@ B-CRASH DEL SISTEMA
 * A
 -il supervisor ha bisogno di modificare una prenotazione  
 -il supervisor richiede la cancellazione di una prenotazione pre-esistente  
--il sistema chiede di spostare la prenotazione preesistente in un'altra aula  
+-il sistema chiede di spostare la prenotazione pre-esistente in un'altra aula  
 -il supervisor non accetta la richiesta del sistema  
 -il sistema cancella la prima prenotazione  
 -il sistema avvisa il teacher della cancellazione  
@@ -145,7 +145,8 @@ può essere continua.
 -il sistema dà un messaggio di conferma di avvenuta registrazione  
 -il sistema manda una conferma di avvenuta registrazione al teacher  
 * SCENARI ALTERNATIVI:
-A- in qualunque momento il sistema può andare in crash  
+A
+-in qualunque momento il sistema può andare in crash  
 -il sistema va in crash  
 -il sistema mostra un messaggio d'errore e invita a riprovare più tardi  
 
