@@ -1,5 +1,5 @@
 
-#PRENOTARE UN' AULA
+#Prenotare un'aula
 
 * PORTATA: applicazione per prenotare un'aula
 * OBIETTIVO UTENTE: prenotare un'aula
@@ -29,7 +29,7 @@ B-CRASH DEL SISTEMA
 -il sistema suggerisce al teacher di ripetere l'operazione
 * FREQUENZA OCCORRENZA: può essere continua
 
-#OSSERVARE LA PRENOTAZIONE DELL'AULA
+#Ossevare lo stato delle prenotazioni
 
 * PORTATA: applicazione per osservare le aule prenotate
 * OBIETTIVO UTENTE: osservare quali aule sono state prenotate
@@ -47,7 +47,7 @@ A-CRASH DEL SISTEMA
 -il sistema suggerisce al teacher di ripetere l'operazione  
 * FREQUENZA OCCORRENZA: può essere continua
 
-#IMPOSTARE UNA PRENOTAZIONE SEMESTRALE
+#impostare una prenotazione semestrale
 
 * PORTATA: applicazione per impostare una prenotazione semestrale
 * OBIETTIVO UTENTE: impostare una prenotazione semestrale di un'aula
