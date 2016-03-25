@@ -11,12 +11,12 @@ supervisor: vuole assicurasi che tutto funzioni correttamente
 * PRECONDIZIONE: il teacher è identificato e autenticato
 * POSTCONDIZIONE: l'aula è prenotata  
 * SCENARIO DI SUCCESSO
--il teacher inserisce i requisiti dell'aula che vuole prenotare
--il sistema verifica la presenza di un'aula con i requisiti specificati
--il sistema trova l'aula
--il sistema chiede conferma al teacher per assegnare l'aula
--il teacher conferma la prenotazione  
--il sistema assegna l'aula al teacher  
+-il teacher inserisce i requisiti dell'aula che vuole prenotare  
+-il sistema verifica la presenza di un'aula con i requisiti specificati  
+-il sistema trova l'aula  
+-il sistema chiede conferma al teacher per assegnare l'aula  
+-il teacher conferma la prenotazione      
+-il sistema assegna l'aula al teacher      
 * SCENARI ALTERNATIVI  
 A-AULA NON DISPONIBILE  
 -il teacher inserisce i requisiti dell'aula che vuole prenotare  
@@ -115,18 +115,18 @@ B-CRASH DEL SISTEMA
 -il sistema aggiorna il calendario delle prenotazioni  
 * C
 -il supervisor ha bisogno di creare una prenotazione  
--il sistema chiede i dettagli della prenotazione   
--il sistema dà opzioni per la prenotazione  
--il supervisor sceglie un opzione  
+-il sistema chiede i requisiti della prenotazione   
+-il sistema dà la possibilità di scegliere un'aula da prenotare  
+-il supervisor sceglie un'aula 
 -il sistema chiede conferma della scelta  
 -il supervisor conferma la scelta  
--il sistema avvisa gli interessati della modifica  
+-il sistema avvisa il teacher della modifica  
 -il sistema aggiorna il calendario delle prenotazioni  
 * D CRASH DEL SISTEMA  
 in qualunque momento il sistema può andare in crash  
 -il sistema va in crash   
 -il sistema mostra un messaggio d'errore e invita a riprovare più tardi  
-*FREQUENZA DI OCCORRENZA:  
+* FREQUENZA DI OCCORRENZA:  
 può essere continua.  
 
 ##Creare account teacher
@@ -140,7 +140,7 @@ può essere continua.
 * SCENARIO DI SUCCESSO:   
 -il supervisor vuole creare l'account  
 -il sistema chiede i dati del teacher  
--il supervisor inserisce i dati  
+-il supervisor inserisce i dati che consistono in nome, cognome ed e-mail, il sistema genera automaticamente una password    
 -il sistema registra i dati  
 -il sistema dà un messaggio di conferma di avvenuta registrazione  
 -il sistema manda una conferma di avvenuta registrazione al teacher  
