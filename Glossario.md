@@ -1,6 +1,6 @@
 
 
-REQUISITI: con requisiti si intendono tutte le caratteristiche delle aule prenotate che consistono in:  
+REQUISITI: con requisiti si intendono tutte le caratteristiche delle aule che consistono in:  
 -numero di posti disponibili  
 -presenza di un proiettore  
 -presenza o assenza di una lavagna  
