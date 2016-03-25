@@ -1,4 +1,4 @@
-#Glossario
+
 
 requisiti: con requisiti si intendono tutte le caratteristiche delle aule prenotate che consistono in:  
 -numero di posti disponibili  
