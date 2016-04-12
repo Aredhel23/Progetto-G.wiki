@@ -29,6 +29,8 @@ B-CRASH DEL SISTEMA
 -il sistema suggerisce al teacher di ripetere l'operazione
 * FREQUENZA OCCORRENZA: può essere continua
 
+![sequence](https://github.com/claudio-unipv/Progetto-G/blob/master/docs/sequenceDiagramUseCase1.png)
+
 ##Ossevare lo stato delle prenotazioni
 
 * PORTATA: applicazione per osservare le aule prenotate
