@@ -31,7 +31,7 @@ B-CRASH DEL SISTEMA
 
 ![sequence](https://github.com/claudio-unipv/Progetto-G/blob/master/docs/sequenceDiagramUseCase1.png)
 
-##Ossevare lo stato delle prenotazioni
+##Osservare lo stato delle prenotazioni
 
 * PORTATA: applicazione per osservare le aule prenotate
 * OBIETTIVO UTENTE: osservare quali aule sono state prenotate
