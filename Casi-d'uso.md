@@ -1,5 +1,5 @@
  
-##Prenotare un'aula
+## Caso d'uso 1: Prenotare un'aula
 
 * PORTATA: applicazione per prenotare un'aula
 * OBIETTIVO UTENTE: prenotare un'aula
@@ -31,7 +31,7 @@ B-CRASH DEL SISTEMA
 
 ![sequence](https://github.com/claudio-unipv/Progetto-G/blob/master/docs/sequenceDiagramUseCase1.png)
 
-##Osservare lo stato delle prenotazioni
+## Caso d'uso 2: Osservare lo stato delle prenotazioni
 
 * PORTATA: applicazione per osservare le aule prenotate
 * OBIETTIVO UTENTE: osservare quali aule sono state prenotate
@@ -49,7 +49,7 @@ A-CRASH DEL SISTEMA
 -il sistema suggerisce all'osservatore di ripetere l'operazione  
 * FREQUENZA OCCORRENZA: può essere continua
 
-##Impostare una prenotazione semestrale
+## Caso d'uso 3: Impostare una prenotazione semestrale
 
 * PORTATA: applicazione per impostare una prenotazione semestrale
 * OBIETTIVO UTENTE: impostare una prenotazione semestrale di un'aula
@@ -79,8 +79,9 @@ B-CRASH DEL SISTEMA
 -il sistema suggerisce al supervisor di ripetere l'operazione  
 * FREQUENZA OCCORRENZA: può essere continua 
 
+![sequence](https://github.com/claudio-unipv/Progetto-G/blob/master/docs/sequenceDiagramUseCase3.png)
 
-##Gestire Prenotazioni Straordinarie
+## Caso d'uso 4: Gestire Prenotazioni Straordinarie
 
 * PORTATA: applicazione per la gestione straordinaria delle aule
 * OBIETTIVO UTENTE: modificare le prenotazioni già esistenti
@@ -128,10 +129,9 @@ B-CRASH DEL SISTEMA
 in qualunque momento il sistema può andare in crash  
 -il sistema va in crash   
 -il sistema mostra un messaggio d'errore e invita a riprovare più tardi  
-* FREQUENZA DI OCCORRENZA:  
-può essere continua.  
+* FREQUENZA DI OCCORRENZA: può essere continua.
 
-##Creare account teacher
+## Caso d'uso 5: Creare account teacher
 
 * PORTATA: applicazione per creare account ai teacher
 * OBIETTIVO UTENTE: creare account ai teacher
