@@ -76,7 +76,7 @@ A-AULA NON DISPONIBILE
 -il supervisor conferma la prenotazione  
 -il sistema assegna l'aula al teacher  
 B-CRASH DEL SISTEMA   
--il sistema suggerisce al teacher di ripetere l'operazione  
+-il sistema suggerisce al supervisor di ripetere l'operazione  
 * FREQUENZA OCCORRENZA: può essere continua 
 
 
