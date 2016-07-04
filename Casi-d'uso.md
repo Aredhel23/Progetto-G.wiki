@@ -81,57 +81,7 @@ B-CRASH DEL SISTEMA
 
 ![sequence](https://github.com/claudio-unipv/Progetto-G/blob/master/docs/sequenceDiagramUseCase3.png)
 
-## Caso d'uso 4: Gestire Prenotazioni Straordinarie
-
-* PORTATA: applicazione per la gestione straordinaria delle aule
-* OBIETTIVO UTENTE: modificare le prenotazioni già esistenti
-* ATTORE PRIMARIO: supervisor
-* PARTI INTERESSATE: supervisor vuole modificare le prenotazioni, teacher vuol essere avvisato della modifica, osservatore vuole lo stato delle prenotazioni aggiornate
-* PRECONDIZIONE: alcune aule già prenotate, il supervisor è identificato
-* POSTCONDIZIONE: la modifica della prenotazione ha avuto successo e le parti interessate sono avvisate
-* SCENARIO DI SUCCESSO: 
--il supervisor ha bisogno di modificare una prenotazione  
--il supervisor richiede la cancellazione di una prenotazione pre-esistente  
--il sistema chiede di spostare la prenotazione pre-esistente in un'altra aula  
--il supervisor accetta la richiesta del sistema  
--il sistema cancella la prima prenotazione e assegna l'altra aula  
--il sistema avvisa il teacher della modifica  
--il supervisor prenota la prima aula  
--il sistema aggiorna il calendario delle prenotazioni  
-* SCENARI ALTERNATIVI:
-* A
--il supervisor ha bisogno di modificare una prenotazione  
--il supervisor richiede la cancellazione di una prenotazione pre-esistente  
--il sistema chiede di spostare la prenotazione pre-esistente in un'altra aula  
--il supervisor non accetta la richiesta del sistema  
--il sistema cancella la prima prenotazione  
--il sistema avvisa il teacher della cancellazione  
--il supervisor prenota l'aula  
--il sistema aggiorna il calendario delle prenotazioni  
-* B
--il supervisor ha bisogno di cancellare una prenotazione  
--il supervisor richiede la cancellazione di una prenotazione pre-esistente  
--il sistema chiede conferma della cancellazione  
--il supervisor accetta la richiesta del sistema  
--il sistema cancella la prima prenotazione  
--il sistema avvisa il teacher della cancellazione  
--il sistema aggiorna il calendario delle prenotazioni  
-* C
--il supervisor ha bisogno di creare una prenotazione  
--il sistema chiede i requisiti della prenotazione   
--il sistema dà la possibilità di scegliere un'aula da prenotare  
--il supervisor sceglie un'aula 
--il sistema chiede conferma della scelta  
--il supervisor conferma la scelta  
--il sistema avvisa il teacher della modifica  
--il sistema aggiorna il calendario delle prenotazioni  
-* D CRASH DEL SISTEMA  
-in qualunque momento il sistema può andare in crash  
--il sistema va in crash   
--il sistema mostra un messaggio d'errore e invita a riprovare più tardi  
-* FREQUENZA DI OCCORRENZA: può essere continua.
-
-## Caso d'uso 5: Creare account teacher
+## Caso d'uso 4: Creare account teacher
 
 * PORTATA: applicazione per creare account ai teacher
 * OBIETTIVO UTENTE: creare account ai teacher
@@ -153,4 +103,30 @@ A
 -il sistema mostra un messaggio d'errore e invita a riprovare più tardi  
 * FREQUENZA DI OCCORRENZA: può essere continua  
 
+## Caso d'uso 5: Modifica password degli utenti
 
+* PORTATA: applicazione per modificare la password di un utente
+* OBIETTIVO UTENTE: modificare la password di un utente
+* ATTORE PRIMARIO: supervisor o teacher
+* PARTI INTERESSATE: l'utente vuole modificare la password
+* PRECONDIZIONE: l'utente è identificato
+* POSTCONDIZIONE: la password è modificata
+* SCENARIO DI SUCCESSO:   
+-l'utente vuole modificare la password  
+-il sistema chiede i dati dell'utente    
+-l'utente inserisce i dati che consistono in e-mail, password attuale e password nuova  
+-il sistema controlla che la password rispetti i requisiti di sicurezza      
+-il sistema registra i dati  
+-il sistema dà un messaggio di conferma di avvenuta modifica   
+* SCENARI ALTERNATIVI:  
+A-PASSWORD NON SICURA  
+-l'utente vuole modificare la password  
+-il sistema chiede i dati dell'utente    
+-l'utente inserisce i dati che consistono in e-mail, password attuale e password nuova  
+-il sistema controlla che la password rispetti i requisiti di sicurezza      
+-il sistema mostra un messaggio d'errore perché la password non è sicura e invita a riprovare più tardi  
+B-CRASH DEL SISTEMA   
+-in qualunque momento il sistema può andare in crash  
+-il sistema va in crash  
+-il sistema mostra un messaggio d'errore e invita a riprovare più tardi  
+* FREQUENZA DI OCCORRENZA: può essere continua  
