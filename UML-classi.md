@@ -1,3 +1,3 @@
-#UML classi (seconda iterazione)
+#UML classi
 
-![UML](https://github.com/claudio-unipv/Progetto-G/blob/master/docs/classDiagramUseCase1Iteration2.png)
+![UML](https://github.com/claudio-unipv/Progetto-G/blob/master/docs/classDiagram.png)
