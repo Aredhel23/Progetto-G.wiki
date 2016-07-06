@@ -103,7 +103,9 @@ A
 -il sistema mostra un messaggio d'errore e invita a riprovare più tardi  
 * FREQUENZA DI OCCORRENZA: può essere continua  
 
-## Caso d'uso 5: Modifica password degli utenti
+## Caso d'uso 5: Cancellare account teacher
+
+## Caso d'uso 6: Modifica password degli utenti
 
 * PORTATA: applicazione per modificare la password di un utente
 * OBIETTIVO UTENTE: modificare la password di un utente
@@ -131,4 +133,6 @@ B-CRASH DEL SISTEMA
 -il sistema mostra un messaggio d'errore e invita a riprovare più tardi  
 * FREQUENZA DI OCCORRENZA: può essere continua  
 
-![sequence](https://github.com/claudio-unipv/Progetto-G/blob/master/docs/sequenceDiagramUseCase5.png)
+![sequence](https://github.com/claudio-unipv/Progetto-G/blob/master/docs/sequenceDiagramUseCase6.png)
+
+## Caso d'uso 7: Cancellare una prenotazione
