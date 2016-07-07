@@ -18,7 +18,7 @@ A-MANCATA ELIMINAZIONE ACCOUNT
 -il sistema chiede l'email del teacher  
 -il supervisor inserisce l'email del teacher   
 -il sistema non trova l'account del teacher  
--il sistema mostra un messaggio d'errore e invita a riprovare più tardi  
+-il sistema mostra un messaggio d'errore  
 B-CRASH DEL SISTEMA  
 -in qualunque momento il sistema può andare in crash  
 -il sistema va in crash  
