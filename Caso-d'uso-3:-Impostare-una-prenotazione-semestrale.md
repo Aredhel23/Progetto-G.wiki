@@ -11,7 +11,7 @@ osservatore: vuole verificare la prenotazione delle aule
 * POSTCONDIZIONE: l'aula è prenotata per il periodo indicato  
 * SCENARIO DI SUCCESSO  
 -il supervisor inserisce i requisiti dell'aula che vuole prenotare  
--il supervisor inserisce la data di inizio e fine della prenotazione che vuole effettuare
+-il supervisor inserisce la data di inizio e fine della prenotazione che vuole effettuare  
 -il sistema verifica la presenza di un'aula con i requisiti specificati  
 -il sistema trova l'aula  
 -il sistema chiede conferma al supervisor per assegnare l'aula al teacher  
