@@ -4,9 +4,9 @@
 * OBIETTIVO UTENTE: prenotare un'aula  
 * ATTORE PRIMARIO: teacher o supervisor   
 * PARTI INTERESSATE: un teacher o il supervisor vuole prenotare un'aula  
-* PRECONDIZIONE: il teacher è identificato  
+* PRECONDIZIONE: l'utente è identificato  
 * POSTCONDIZIONE: l'aula è prenotata  
-* SCENARIO DI SUCCESSO
+* SCENARIO DI SUCCESSO  
 -l'utente inserisce i requisiti dell'aula che vuole prenotare  
 -il sistema verifica la presenza di un'aula con i requisiti specificati  
 -il sistema trova l'aula  
