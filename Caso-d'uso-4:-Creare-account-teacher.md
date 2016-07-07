@@ -4,7 +4,7 @@
 * OBIETTIVO UTENTE: creare account ai teacher
 * ATTORE PRIMARIO: supervisor
 * PARTI INTERESSATE: il supervisor vuole creare gli account, il teacher vuole avere l'account per prenotare le aule
-* PRECONDIZIONE: il supervisor è identificato e l'email del teacher
+* PRECONDIZIONE: il supervisor è identificato e ha l'email del teacher
 * POSTCONDIZIONE: l'account è creato
 * SCENARIO DI SUCCESSO:   
 -il supervisor vuole creare l'account  
