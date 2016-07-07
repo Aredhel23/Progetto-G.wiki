@@ -1,7 +1,7 @@
 Durante lo sviluppo del progetto sono stati presi in considerazione questi casi d'uso:
 * [UC1](https://github.com/claudio-unipv/Progetto-G/wiki/Caso-d'uso-1:-Prenotare-un'aula): Prenotazione di un'aula inserendo i requisiti necessari e verificando la sua disponibilità.
 * [UC2](https://github.com/claudio-unipv/Progetto-G/wiki/Caso-d'uso-2:-Osservare-lo-stato-delle-prenotazioni): L'utente ha la possibilità di consultare un elenco delle prenotazione già effettuate.
-* [UC3](https://github.com/claudio-unipv/Progetto-G/wiki/Caso-d'uso-3:-Impostare-una-prenotazione-semestrale): Prenotazione di un'aula inserendo i requisiti necessari e verificando la sua disponibilità. Inoltre è possibile scegliere il periodo &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; durante il quale effettuare la prenotazione, che si ripete con cadenza settimanale.
+* [UC3](https://github.com/claudio-unipv/Progetto-G/wiki/Caso-d'uso-3:-Impostare-una-prenotazione-semestrale): Prenotazione di un'aula inserendo i requisiti necessari e verificando la sua disponibilità. Inoltre è possibile scegliere il periodo durante il quale effettuare la prenotazione, che si ripete con cadenza settimanale.
 * [UC4](https://github.com/claudio-unipv/Progetto-G/wiki/Caso-d'uso-4:-Creare-account-teacher): Il supervisor può aggiungere nuovi account di tipo Teacher.
 * [UC5](https://github.com/claudio-unipv/Progetto-G/wiki/Caso-d'uso-5:-Cancellare-account-teacher): Il supervisor può cancellare account di tipo Teacher.
 * [UC6](https://github.com/claudio-unipv/Progetto-G/wiki/Caso-d'uso-6:-Modifica-password-degli-utenti): Ogni utente può modificare la password che gli è stata assegnata.
