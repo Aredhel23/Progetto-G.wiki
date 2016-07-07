@@ -13,13 +13,13 @@
 -il sistema cancella l'account   
 -il sistema dà un messaggio di conferma di avvenuta cancellazione  
 * SCENARI ALTERNATIVI:  
-A  
+A-MANCATA ELIMINAZIONE ACCOUNT  
 -il supervisor vuole eliminare l'account  
 -il sistema chiede l'email del teacher  
 -il supervisor inserisce l'email del teacher   
 -il sistema non trova l'account del teacher  
 -il sistema mostra un messaggio d'errore e invita a riprovare più tardi  
-B  
+B-CRASH DEL SISTEMA  
 -in qualunque momento il sistema può andare in crash  
 -il sistema va in crash  
 -il sistema mostra un messaggio d'errore e invita a riprovare più tardi  
