@@ -19,3 +19,5 @@ A-CRASH DEL SISTEMA
 -il sistema va in crash  
 -il sistema mostra un messaggio d'errore e invita a riprovare più tardi  
 * FREQUENZA DI OCCORRENZA: può essere continua  
+
+![sequence](https://github.com/claudio-unipv/Progetto-G/blob/master/docs/sequenceDiagramUseCase4.png)
