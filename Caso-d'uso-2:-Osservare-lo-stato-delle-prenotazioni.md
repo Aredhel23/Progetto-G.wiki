@@ -10,7 +10,7 @@ osservatore: vuole verificare la prenotazione delle aule
 SCENARIO DI SUCCESSO  
 -l'osservatore accede al sistema  
 -l'osservatore chiede al sistema di vedere le prenotazioni effettuate fino a quel momento  
--l'osservatore osserva lo stato prenotazioni  
+-l'osservatore osserva lo stato delle prenotazioni  
 * SCENARI ALTERNATIVI  
 A-CRASH DEL SISTEMA  
 -il sistema suggerisce all'osservatore di ripetere l'operazione  
