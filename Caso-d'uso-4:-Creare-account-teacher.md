@@ -12,7 +12,6 @@
 -il supervisor inserisce l'email del teacher, il sistema genera automaticamente una password    
 -il sistema registra i dati  
 -il sistema dà un messaggio di conferma di avvenuta registrazione  
--il sistema manda una conferma di avvenuta registrazione al teacher  
 * SCENARI ALTERNATIVI:  
 A-CRASH DEL SISTEMA  
 -in qualunque momento il sistema può andare in crash  
