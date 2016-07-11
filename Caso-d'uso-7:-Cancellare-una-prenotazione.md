@@ -19,3 +19,5 @@ A-PRENOTAZIONE NON TROVATA
 B-CRASH DEL SISTEMA   
 -il sistema suggerisce al supervisor di ripetere l'operazione
 * FREQUENZA OCCORRENZA: può essere continua
+
+![sequence](https://github.com/claudio-unipv/Progetto-G/blob/master/docs/sequenceDiagramUseCase7.png)
