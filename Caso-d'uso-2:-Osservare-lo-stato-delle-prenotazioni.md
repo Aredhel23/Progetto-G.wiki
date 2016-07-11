@@ -15,3 +15,5 @@ SCENARIO DI SUCCESSO
 A-CRASH DEL SISTEMA  
 -il sistema suggerisce all'osservatore di ripetere l'operazione  
 * FREQUENZA OCCORRENZA: può essere continua
+
+![sequence](https://github.com/claudio-unipv/Progetto-G/blob/master/docs/sequenceDiagramUseCase2.png)
